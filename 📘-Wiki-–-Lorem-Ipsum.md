@@ -22,3 +22,40 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praes
 - Infraestructura Cloud
 
 ### Diagrama lógico (ejemplo)
+
+Usuario
+↓
+Frontend
+↓
+Backend API
+↓
+Base de Datos
+
+
+
+---
+
+## 🧰 Tecnologías Utilizadas
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+| Capa | Tecnología |
+|----|-----------|
+| Frontend | React / Angular |
+| Backend | .NET |
+| Base de Datos | SQL Server |
+| CI/CD | GitHub Actions |
+| Cloud | Azure |
+
+---
+
+## ⚙️ Configuración del Entorno
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+### Variables de entorno requeridas
+
+```text
+DB_CONNECTION_STRING
+KEYVAULT_URL
+API_BASE_URL
