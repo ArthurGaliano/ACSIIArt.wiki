@@ -1,11 +1,10 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing e
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 Ambientes
 
 DEV
 
 QA
-hoy
 
 PRD
 
