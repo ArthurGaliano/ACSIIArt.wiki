@@ -1,7 +1,7 @@
 
 ## 🧭 Introducción
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.  
+Lorem ipsum dolor sit amet.
 Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
 Este Wiki tiene como finalidad **documentar de manera estructurada** el proyecto, sus flujos, configuraciones y decisiones técnicas relevantes.
